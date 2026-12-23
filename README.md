@@ -27,15 +27,16 @@ Fast Clicker lets you start and stop automatic clicking from the active tab, dis
 
 ## File Description
 
-| **FILE**        | **DESCRIPTION**                                                          |
-| :-------------: | ------------------------------------------------------------------------ |
-| `assets`        | Contains the resources required for the repository.                      |
-| `manifest.json` | Chrome manifest file (V3) that declares extension metadata.              |
-| `background.js` | Background service worker that manages the shortcut and click counter.   |
-| `popup`         | Contains the popup interface: `popup.html`, `popup.css`, and `popup.js`. |
-| `scripts`       | Placeholder for extra logic or utility functions.                        |
-| `images`        | Folder containing icons or UI images.                                    |
-| `README.md`     | The README file you are currently reading 😉.                            |
+| **FILE**        | **DESCRIPTION**                                                                      |
+| :-------------: | ------------------------------------------------------------------------------------ |
+| `assets`        | Contains the resources required for the repository.                                  |
+| `manifest.json` | Chrome manifest file (V3) that declares extension metadata.                          |
+| `background.js` | Background service worker that manages the shortcut and click counter.               |
+| `popup`         | Contains the popup interface: `popup.html`, `popup.css`, and `popup.js`.             |
+| `scripts`       | Placeholder for extra logic or utility functions.                                    |
+| `images`        | Folder containing icons or UI images.                                                |
+| `LICENSE`       | Defines the terms and conditions for using, modifying, and distributing the project. |
+| `README.md`     | The README file you are currently reading 😉.                                        |
 
 ## Installation & Usage
 
